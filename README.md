@@ -83,7 +83,7 @@ Extend your signatures with powerful marketing and branding tools:
 
 - **Sign Off** – create a handwritten signature and add it as a personal sign-off to your email signature
 - **URL Builder** – generate UTM-tagged URLs and seamlessly track your campaigns in Google Analytics
-- **Banner Maker** *(coming soon)* – design and add eye-catching banners to promote events, offers, or announcements directly in your email signature
+- **Banner Maker** – design and add eye-catching banners to promote events, offers, or announcements directly in your email signature
 
 Check out **[MySigMail](https://mysigmail.com)** and start creating professional email signatures in seconds.
 
@@ -97,12 +97,26 @@ MySigMail is an open-source project but only accepting contributions for bug fix
 
 ## License
 
-This project is licensed under the [AGPL-3.0](https://github.com/antonreshetov/mysigmail/blob/master/LICENSE).
+This project is dual-licensed:
 
-## Commercial Use
+- **Open Source:** [GNU AGPL-3.0](https://github.com/antonreshetov/mysigmail/blob/master/LICENSE)
+- **Commercial:** [MySigMail Commercial Internal License (one-time)](https://mysigmail.com/solutions/self-hosted-email-signature-generator)
 
-For commercial use, please contact me for a commercial license at reshetov.art@gmail.com.
+## Commercial License
 
-By using this software, you agree to the terms of the license.
+If your organization wants to self-host, customize, or white-label MySigMail internally without the copyleft, network source disclosure (§13), or UI copyright notice obligations of the GNU AGPL-3.0, you can purchase a **[Commercial Internal License (one-time)](https://mysigmail.com/solutions/self-hosted-email-signature-generator)**.
+
+What’s included:
+
+- **Private forks & modifications** — keep forks and connected internal backend / Workspace push services in private repositories without publishing source code
+- **Full white-labeling** — remove or replace MySigMail branding, logos, links, donation dialogs, and UI copyright notices (including `Footer.vue` and `Branding.vue`)
+- **Single organization, unlimited internal seats** — perpetual license for the open-source codebase as of the purchase date, with unlimited internal users and exported HTML signatures (provided as-is without SLA)
+- **Instant B2B checkout via Paddle** — includes an official VAT/tax invoice and downloadable Commercial License Agreement & Certificate PDF
+
+> **Internal use only:** The Commercial Internal License covers internal deployment by one (1) organization and does not include the hosted SaaS platform at `mysigmail.com` or rights to resell, sublicense, or offer the software as a public/paid SaaS product or embeddable SDK.
+
+For multi-entity licensing or custom inquiries, contact **reshetov.art@gmail.com**.
+
+By using this software, you agree to the terms of the applicable license.
 
 Copyright (c) 2019-present, [Anton Reshetov](https://github.com/antonreshetov).
