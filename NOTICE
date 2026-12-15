@@ -1,0 +1,33 @@
+MySigMail
+Copyright (c) 2019-present Anton Reshetov
+https://mysigmail.com
+https://github.com/antonreshetov/mysigmail
+
+This software is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0).
+See the LICENSE file for the full license text.
+
+Additional Attribution Notice (AGPL-3.0 Section 7(b))
+-----------------------------------------------------
+Under Section 7(b) of AGPL-3.0, the following condition applies to the material
+in src/components/preview/Footer.vue and src/components/templates/components/special/Branding.vue
+for which Anton Reshetov holds copyright. Preserve the copyright notice naming Anton
+Reshetov, the AGPL-3.0 license notice, and the attribution identifying the
+original application as MySigMail in the Appropriate Legal Notices of interactive
+interfaces containing that material. The notices may be presented through any
+convenient, prominently visible interface feature, such as a footer or an About menu item.
+
+Exported Signature Output
+-------------------------
+HTML email signatures created with MySigMail belong to the user and are not
+subject to AGPL-3.0 source-disclosure copyleft requirements when sent in emails.
+Removal of the built-in MySigMail attribution line or editor UI footer in
+modified deployments requires a Commercial Internal License.
+
+Commercial License
+------------------
+A separate one-time Commercial Internal License is available for internal company
+deployment without AGPL-3.0 obligations, including private forks and full
+white-labeling:
+https://mysigmail.com/solutions/self-hosted-email-signature-generator
+
+Contact: reshetov.art@gmail.com
